@@ -1,0 +1,94 @@
+body {
+  background-color: #d7fdd569;
+}
+
+
+.brand {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1c1e26;
+}
+.brand-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background-color: #198754;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+
+.verify-card {
+  background-color: white;
+  border: 1px solid #e6e6e6;
+  border-radius: 16px;
+  padding: 30px 30px 25px;
+}
+
+
+.step-radio {
+  display: none;
+}
+
+
+.steps {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.step {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.step:hover {
+  color: #495057;
+}
+.step-line {
+  flex: 1;
+  height: 1px;
+  background-color: #dee2e6;
+  margin: 0 12px;
+  min-width: 20px;
+}
+
+#tab1:checked ~ .steps label[for="tab1"],
+#tab2:checked ~ .steps label[for="tab2"],
+#tab3:checked ~ .steps label[for="tab3"] {
+  color: #198754;
+}
+
+
+.panel-step {
+  display: none;
+}
+#tab1:checked ~ #panel-1,
+#tab2:checked ~ #panel-2,
+#tab3:checked ~ #panel-3 {
+  display: block;
+}
+
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #198754;
+  box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.15);
+}
+.input-group-text {
+  background-color: #fff;
+}
+
+
+@media (max-width: 576px) {
+  .verify-card {
+    padding: 20px;
+  }
+  .step {
+    font-size: 0.7rem;
+  }
+  .step-line {
+    margin: 0 6px;
+  }
+}
